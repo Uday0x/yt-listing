@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YouTube Videos UI</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#0f0f0f] text-white">
+
+  <!-- Navbar -->
+  <nav class="flex items-center justify-between px-6 py-4 border-b border-gray-800">
+
+    <h1 class="text-2xl font-bold text-red-500">
+      YouTube UI
+    </h1>
+
+    <input
+      type="text"
+      placeholder="Search"
+      class="bg-[#222222] px-4 py-2 rounded-full outline-none w-[300px]"
+    />
+
+  </nav>
+
+  <!-- Videos Container -->
+  <div
+    id="videosContainer"
+    class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 p-6"
+  >
+
+    <!-- Loader -->
+    <div id="loader" class="text-center col-span-full text-xl">
+      Loading videos...
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
